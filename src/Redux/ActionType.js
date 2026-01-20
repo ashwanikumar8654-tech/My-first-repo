@@ -1,0 +1,7 @@
+export const ActionType = {
+    INCREAMENT:"INCREAMENT",
+    DECREAMENT:"DECREAMENT",
+    GETALLDATA:"GETALLDATA"
+}
+
+
